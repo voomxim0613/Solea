@@ -58,6 +58,7 @@ https://github.com/MParvin/V2Check.git
 https://github.com/MRGhust/NOBODY-VPN.git
 https://github.com/MS33834/freenode.git
 https://github.com/Mcloud136/v2node.git
+https://github.com/Mr-huzhifei/vpn.git
 https://github.com/NOVA-X-Code/Labokingfreesurf-V2ray-Docker.git
 https://github.com/NOVA-X-PANEL/NOVA-X-PANEL.git
 https://github.com/NakuTenshi/v2forge.git
@@ -67,6 +68,7 @@ https://github.com/NodeOOF/V2TOClash.git
 https://github.com/RANGER-exe/CloudBreak.git
 https://github.com/Regan7777/tizijiedian.git
 https://github.com/RezaXAfrasyabi/stealth-proxy-vps-setup.git
+https://github.com/Romaxa55/MegaV_Public.git
 https://github.com/Ryan-PG/ry-v2ray-config-extractor.git
 https://github.com/SamNet-dev/cfray.git
 https://github.com/ScannerVpn/CdnScanner.git
@@ -190,6 +192,7 @@ https://github.com/motao123/x-ui.git
 https://github.com/myikuns/jichangtz-tuijian.git
 https://github.com/myikuns/vpnproxy.git
 https://github.com/myominn062-svg/mk-studio-vpn-service.git
+https://github.com/nayavikitha-hub/JiChangTuiJian.git
 https://github.com/negeek/x-ui-pro-doprax.git
 https://github.com/nestthub/v2hub-api.git
 https://github.com/nichind/singbox2proxy.git
