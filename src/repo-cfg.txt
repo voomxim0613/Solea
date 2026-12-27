@@ -203,6 +203,7 @@ https://github.com/nayavikitha-hub/JiChangTuiJian.git
 https://github.com/negeek/x-ui-pro-doprax.git
 https://github.com/nestthub/v2hub-api.git
 https://github.com/nichind/singbox2proxy.git
+https://github.com/nilvox/node-subscription.git
 https://github.com/ninjastrikers/nexus-nodes.git
 https://github.com/nodesfree/nodesfree.git
 https://github.com/nodesfree/nodesfree.github.io.git
